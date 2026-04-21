@@ -62,7 +62,7 @@ export default function AppRouter() {
         <Routes>
 
           {/* Public */}
-          {/* <Route path="/login" element={<LoginPage />} /> */}
+          <Route path="/login" element={<LoginPage />} />
 
           {/* Protected — all routes share AdminLayout (sidebar + topbar) */}
           <Route
